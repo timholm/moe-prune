@@ -1,0 +1,12 @@
+# moe-prune
+
+> Evolutionary pruning framework that finds optimal non-uniform layer-wise expert allocations for Sparse Mixture-of-Experts models using ESAP (Expert Speculative Assessment for Pruning).
+
+## Docs
+
+- [README](README.md): Overview, install, usage, API reference
+- [SPEC](SPEC.md): Original requirements and design
+- [moe_prune.py](moe_prune.py): Core library — data structures, ESAP metric, evolutionary search, pruning execution, synthetic model builder, CLI demo
+- [test_moe_prune.py](test_moe_prune.py): Test suite — 35 tests covering router entropy, activation frequencies, ESAP scoring, genetic operators, evolutionary search, and pruning application
+- [pyproject.toml](pyproject.toml): Project metadata and build configuration
+- [Makefile](Makefile): Build and test commands (make test, make lint)
